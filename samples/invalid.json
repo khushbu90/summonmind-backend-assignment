@@ -1,0 +1,22 @@
+{
+  "schema": {
+    "version": 1,
+    "fields": {
+      "firstName": "string",
+      "age": "number"
+    }
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "level": "field",
+      "field": "age",
+      "condition": "value >= 18",
+      "action": "validate"
+    }
+  ],
+  "data": {
+    "firstName": "Khushbu",
+    "age": 16
+  }
+}
